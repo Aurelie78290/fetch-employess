@@ -1,3 +1,5 @@
+import "./EmployeeCard.css"
+
 interface EmployeeCardProps {
     employee: {
         name: {

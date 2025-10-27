@@ -1,0 +1,25 @@
+.DisplayEmployee {
+    display: flex;
+    align-items: center;
+    gap:1rem;
+    background-color: #82a6b1;
+    border: 1px solid #76949f;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.DisplayEmployee img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #f4f4f6;
+}
+
+.DisplayEmployee figcaption {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}

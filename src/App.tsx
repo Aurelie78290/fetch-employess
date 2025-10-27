@@ -3,6 +3,7 @@ import EmployeeCard from './components/EmployeeCard';
 import './App.css';
 
 function App() {
+  
   const sampleEmployee = {
     name:{
       first:"Charlie",
@@ -14,10 +15,22 @@ function App() {
     },
   };
 
+  const [employee, setEmployee]=useState(sampleEmployee);
+
+  const getEmployee = () => {
+    fetch("https://randomuser.me/api?nat=en")
+    .then((response) => response.json())
+    .then((data) => {
+      setEmployee(data.results[0]);
+    });
+  };
+
+
   return (
     <>
-      <div>
-        <EmployeeCard employee={sampleEmployee} />
+      <div className='App'>
+        <EmployeeCard employee={employee} />
+        <button type='button' onClick={getEmployee}>Get employee</button>
       </div>
     </>
   )
